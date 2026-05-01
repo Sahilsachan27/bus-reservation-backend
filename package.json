@@ -1,0 +1,30 @@
+{
+  "name": "online-bus-reservation-system",
+  "version": "1.0.0",
+  "description": "A complete online bus reservation system with Express, SQLite, and a responsive frontend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node server.js --seed-only"
+  },
+  "keywords": [
+    "bus",
+    "reservation",
+    "booking",
+    "express",
+    "sqlite"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.9.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.4.2",
+    "express": "^4.21.2",
+    "mongoose": "^9.6.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
