@@ -207,6 +207,10 @@ app.get("/api/admin/stats", async (_req, res) => {
   });
 });
 
+app.get("/", (req, res) => {
+  res.send("Bus Reservation API is running!");
+});
+
 app.get("*", (_req, res) => {
   res.sendFile(path.join(__dirname, "../frontend", "index.html"));
 });
