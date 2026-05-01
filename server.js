@@ -14,9 +14,6 @@ const MONGODB_URI = process.env.MONGODB_URI || "mongodb://localhost:27017/bus_re
 app.use(cors());
 app.use(express.json());
 
-// Update this line to point to the new frontend folder
-app.use(express.static(path.join(__dirname, "../frontend")));
-
 // --- Mongoose Models ---
 const busSchema = new mongoose.Schema({
   name: String,
